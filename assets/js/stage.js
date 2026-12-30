@@ -604,7 +604,7 @@ const OOP_SAY = [
   [/\+\+/g, ' plus plus '], [/\+=/g, ' plus equals '], [/-=/g, ' minus equals '], [/&&/g, ' and '], [/\|\|/g, ' or '],
   [/~(?=[A-Za-z])/g, 'tilde '], [/\[\]/g, ' array '], [/\bstd\b/g, 'standard'], [/\bcout\b/g, 'C out'], [/\bcin\b/g, 'C in'], [/\bendl\b/g, 'end L'],
   [/\bUGC NET\b/g, 'U G C net'], [/\bIBPS SO\b/g, 'I B P S S O'], [/\bSBI SO\b/g, 'S B I S O'], [/\bNQT\b/g, 'N Q T'], [/\bGenC\b/g, 'Gen C'],
-  [/\bPAN\b/g, 'pan'], [/\bCPython\b/g, 'C Python'], [/\bJavaScript\b/g, 'Java Script'], [/\bjavac\b/g, 'java C'], [/\bg\+\+/g, 'G plus plus'], [/\.java\b/g, ' dot java'], [/\.cpp\b/g, ' dot C P P'], [/\.py\b/g, ' dot P Y'],
+  [/\bPAN\b/g, 'pan'], [/\bgetrefcount\b/g, 'get ref count'], [/\bdeque\b/g, 'deck'], [/\bmaxlen\b/g, 'max len'], [/\bgc\b/g, 'G C'], [/\bCPython\b/g, 'C Python'], [/\bJavaScript\b/g, 'Java Script'], [/\bjavac\b/g, 'java C'], [/\bg\+\+/g, 'G plus plus'], [/\.java\b/g, ' dot java'], [/\.cpp\b/g, ' dot C P P'], [/\.py\b/g, ' dot P Y'],
   [/@classmethod\b/g, 'at class method'], [/@staticmethod\b/g, 'at static method'], [/@abstractmethod\b/g, 'at abstract method'], [/@property\b/g, 'at property'], [/@dataclass\b/g, 'at data class'],
   [/\bclassmethod\b/g, 'class method'], [/\bstaticmethod\b/g, 'static method'], [/\babstractmethod\b/g, 'abstract method'], [/\bdataclass(es)?\b/g, 'data class$1'],
   [/\bisinstance\b/g, 'is instance'], [/\bissubclass\b/g, 'is subclass'], [/\bdeepcopy\b/g, 'deep copy'], [/\bgetattr\b/g, 'get attr'], [/\bsetattr\b/g, 'set attr'], [/\bhasattr\b/g, 'has attr'],
