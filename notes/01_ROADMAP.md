@@ -49,7 +49,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 | 18 | Association, Aggregation and Composition (HAS-A) | 🟡 | ✅ Ready |
 | | **Module 5: Polymorphism** | | |
 | 19 | Polymorphism and Method Overriding | 🔴 | ✅ Ready |
-| 20 | Duck Typing: Polymorphism the Python Way | 🟡 | ⬜ |
+| 20 | Duck Typing: Polymorphism the Python Way | 🟡 | ✅ Ready |
 | 21 | Method Overloading, and Compile-Time vs Run-Time Polymorphism | 🔴 | ⬜ |
 | 22 | Static vs Dynamic Binding, and Virtual Functions | 🟡 | ⬜ |
 | | **Module 6: Abstract Classes and Interfaces** | | |

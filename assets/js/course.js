@@ -35,7 +35,7 @@ const COURSE = {
     ]},
     { id: 'polymorphism', title: 'Polymorphism', icon: '🎭', blurb: 'One name, many forms: overriding, duck typing and overloading.', lessons: [
       { n: 19, id: 'polymorphism-overriding', title: 'Polymorphism and Method Overriding', priority: 'must', ready: true, q: 53, keys: 'runtime polymorphism override dynamic dispatch' },
-      { n: 20, id: 'duck-typing', title: 'Duck Typing: Polymorphism the Python Way', priority: 'imp', keys: 'duck typing eafp interface protocol' },
+      { n: 20, id: 'duck-typing', title: 'Duck Typing: Polymorphism the Python Way', priority: 'imp', ready: true, q: 45, keys: 'duck typing eafp interface protocol' },
       { n: 21, id: 'overloading', title: 'Method Overloading, and Compile-Time vs Run-Time Polymorphism', priority: 'must', keys: 'overloading vs overriding default arguments args singledispatch static polymorphism' },
       { n: 22, id: 'binding-virtual', title: 'Static vs Dynamic Binding, and Virtual Functions', priority: 'imp', keys: 'early late binding virtual function pure virtual vtable c++ virtual destructor slicing' },
     ]},
