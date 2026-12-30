@@ -95,6 +95,7 @@ class Stage {
     });
   }
   _reg(id, g, x, y, w = 0, h = 0, ox = 0, oy = 0) {
+    if (this.items[id]) console.error('Duplicate stage item id: ' + id);
     g.classList.add('item');
     this.items[id] = { g, x, y, w, h, ox, oy };
     return g;
@@ -338,6 +339,17 @@ class Stage {
       this.items[id + '.' + r.k].val = r.val;
     });
     return this._reg(id, g, x, y, W, H);
+  }
+  /* change the text of a class-card row ('<id>.f0', '<id>.m1') and flash it */
+  setRow(part, text) {
+    const r = this.items[part];
+    if (!r) throw new Error('Unknown row: ' + part);
+    const t = r.g.querySelector('text');
+    t.textContent = '';
+    const mm = /^([+\-#~])\s?(.*)$/.exec(text);
+    if (mm) { el('tspan', { class: 'vis vis-' + { '+': 'pub', '-': 'pri', '#': 'pro', '~': 'pkg' }[mm[1]] }, t).textContent = mm[1] + ' '; el('tspan', {}, t).textContent = mm[2]; }
+    else t.textContent = text;
+    this.flash(part);
   }
   setField(id, key, value) {
     const r = this.items[id + '.' + key];
@@ -592,7 +604,7 @@ const OOP_SAY = [
   [/\+\+/g, ' plus plus '], [/\+=/g, ' plus equals '], [/-=/g, ' minus equals '], [/&&/g, ' and '], [/\|\|/g, ' or '],
   [/~(?=[A-Za-z])/g, 'tilde '], [/\[\]/g, ' array '], [/\bstd\b/g, 'standard'], [/\bcout\b/g, 'C out'], [/\bcin\b/g, 'C in'], [/\bendl\b/g, 'end L'],
   [/\bUGC NET\b/g, 'U G C net'], [/\bIBPS SO\b/g, 'I B P S S O'], [/\bSBI SO\b/g, 'S B I S O'], [/\bNQT\b/g, 'N Q T'], [/\bGenC\b/g, 'Gen C'],
-  [/\bCPython\b/g, 'C Python'], [/\bJavaScript\b/g, 'Java Script'], [/\bjavac\b/g, 'java C'], [/\bg\+\+/g, 'G plus plus'], [/\.java\b/g, ' dot java'], [/\.cpp\b/g, ' dot C P P'], [/\.py\b/g, ' dot P Y'],
+  [/\bPAN\b/g, 'pan'], [/\bCPython\b/g, 'C Python'], [/\bJavaScript\b/g, 'Java Script'], [/\bjavac\b/g, 'java C'], [/\bg\+\+/g, 'G plus plus'], [/\.java\b/g, ' dot java'], [/\.cpp\b/g, ' dot C P P'], [/\.py\b/g, ' dot P Y'],
   [/@classmethod\b/g, 'at class method'], [/@staticmethod\b/g, 'at static method'], [/@abstractmethod\b/g, 'at abstract method'], [/@property\b/g, 'at property'], [/@dataclass\b/g, 'at data class'],
   [/\bclassmethod\b/g, 'class method'], [/\bstaticmethod\b/g, 'static method'], [/\babstractmethod\b/g, 'abstract method'], [/\bdataclass(es)?\b/g, 'data class$1'],
   [/\bisinstance\b/g, 'is instance'], [/\bissubclass\b/g, 'is subclass'], [/\bdeepcopy\b/g, 'deep copy'], [/\bgetattr\b/g, 'get attr'], [/\bsetattr\b/g, 'set attr'], [/\bhasattr\b/g, 'has attr'],

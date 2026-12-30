@@ -29,9 +29,9 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 | 01 | Why OOP? Procedural vs Object-Oriented Programming | 🔴 | ✅ Ready |
 | 02 | Class and Object | 🔴 | ✅ Ready |
 | 03 | Your First Class: Attributes, Methods and self | 🔴 | ✅ Ready |
-| 04 | Objects in Memory: References, id(), is vs == | 🔴 | ⬜ |
+| 04 | Objects in Memory: References, id(), is vs == | 🔴 | ✅ Ready |
 | | **Module 2: Building Classes** | | |
-| 05 | Constructors: __init__, Default Values and Alternative Constructors | 🔴 | ⬜ |
+| 05 | Constructors: __init__, Default Values and Alternative Constructors | 🔴 | ✅ Ready |
 | 06 | Class Attributes vs Instance Attributes | 🔴 | ⬜ |
 | 07 | @classmethod vs @staticmethod | 🔴 | ⬜ |
 | 08 | Access Control: Public, _Protected and __Private | 🔴 | ✅ Ready |

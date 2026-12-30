@@ -11,10 +11,10 @@ const COURSE = {
       { n: 1, id: 'what-is-oop', title: 'Why OOP? Procedural vs Object-Oriented Programming', priority: 'must', ready: true, q: 44, keys: 'oops meaning need advantages disadvantages paradigm four pillars features' },
       { n: 2, id: 'class-and-object', title: 'Class and Object', priority: 'must', ready: true, q: 46, keys: 'blueprint instance state behaviour class vs object memory' },
       { n: 3, id: 'first-class', title: 'Your First Class: Attributes, Methods and self', priority: 'must', ready: true, q: 44, keys: 'self instance attribute method dot this' },
-      { n: 4, id: 'objects-in-memory', title: 'Objects in Memory: References, id(), is vs ==', priority: 'must', keys: 'reference name binding aliasing mutable immutable identity equality' },
+      { n: 4, id: 'objects-in-memory', title: 'Objects in Memory: References, id(), is vs ==', priority: 'must', ready: true, q: 51, keys: 'reference name binding aliasing mutable immutable identity equality' },
     ]},
     { id: 'building-classes', title: 'Building Classes', icon: '🏗️', blurb: 'Constructors, class vs instance data, access control, encapsulation and abstraction.', lessons: [
-      { n: 5, id: 'constructors', title: 'Constructors: __init__, Default Values and Alternative Constructors', priority: 'must', keys: 'init constructor default parameterised __new__ overloading constructors' },
+      { n: 5, id: 'constructors', title: 'Constructors: __init__, Default Values and Alternative Constructors', priority: 'must', ready: true, q: 50, keys: 'init constructor default parameterised __new__ overloading constructors' },
       { n: 6, id: 'class-vs-instance', title: 'Class Attributes vs Instance Attributes', priority: 'must', keys: 'static variable class variable shared counter' },
       { n: 7, id: 'classmethod-staticmethod', title: '@classmethod vs @staticmethod', priority: 'must', keys: 'static method class method cls factory' },
       { n: 8, id: 'access-control', title: 'Access Control: Public, _Protected and __Private', priority: 'must', ready: true, q: 45, keys: 'access modifiers specifiers name mangling private protected public java c++' },

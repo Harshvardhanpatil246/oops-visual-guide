@@ -26,7 +26,7 @@
 - **All teaching code is Python 3** (it runs on Python 3.14 here; use only features from Python 3.8+ unless the lesson is about a newer one, and say so).
 - Add a short **Java or C++ note** only where an interview or exam question is about something Python does differently (access modifiers, method overloading, interfaces, `final`, virtual functions, destructors, friend functions, constructor overloading, copy constructors, why Java has no multiple inheritance). Use a callout with `tone: 'java'` or `tone: 'cpp'`, or a `tabs` block (Python tab first). Keep it to what the question needs.
 - Government exams ask mostly in **C++** style (some Java). Put those MCQs in the question bank's exam section with `code: { lang: 'cpp', ... }` and check them with g++ like any other program.
-- Code style: 4-space indent, `snake_case` names, PascalCase classes, f-strings for output. **Output must be plain ASCII** (write `Rs.` not the rupee sign). Keep step-card code lines **≤ 42 characters** where possible (the side panel is narrow); stage code panels can be wider (up to ~60 characters at size 12.5).
+- Code style: 4-space indent, `snake_case` names, PascalCase classes, f-strings for output. **Output must be plain ASCII** (write `Rs.` not the rupee sign). Keep step-card code lines **≤ 40 characters** (the side panel is narrow); stage code panels can be wider (up to ~60 characters at size 12.5).
 - Shared examples, so lessons feel connected: `BankAccount` (holders Priya, Rahul), `Student` (Aarav, Diya, Kabir), `Car`, `Animal` → `Dog` / `Cat`, `Shape` → `Circle` / `Rectangle`, `Employee`. Indian names, realistic Rs. amounts.
 
 ## 4. Priority tags
@@ -98,6 +98,8 @@ The look follows the reference course: **isometric cream blocks on a faded iso g
 - `s.arrow(id, from, to, {kind, label, bend, via})` kinds: `extends` (hollow triangle), `implements` (dashed, hollow triangle), `has` (hollow diamond at from), `owns` (filled diamond at from), `assoc`, `uses` (dashed), `ref` (variable → object, accent), `flow`, `line`. Ends stop at box edges.
 - `s.tag(id, x, y, text, cls)` cls: '' | good | bad | note | accent | plain | title | big | code. `s.area(id, x, y, w, h, title)`, `s.node(id, x, y, icon, label, {w, h})`, `s.bar(id, x, y, w, h, label, tone)`, `s.grid(id, cx, top, {cols, rows, w: [..], rh})` (stage table, rows `id.<r>`), `s.link(id, a, b, {dashed})`, `s.packet(id, label, tone)` + `s.at` / `await s.move(id, [points], ms, a)`.
 - State: `s.show(id)`, `s.hide(id)`, `s.hl(id, on)`, `s.mark(idOrPart, 'hl'|'good'|'bad'|'dim'|'new'|null)`, `s.setText(id, text)` (tags, packets, block labels).
+- `s.setRow('<cls id>.m1', '+ new text')` changes a class-card row (with a flash). Object-card rows cannot be added or hidden one by one: swap two prebuilt cards instead. Grid cells can be marked only by whole row (`s.mark('<grid>.<r>', …)`) or column (`s.col`).
+- **Known limits (learned in batch 1):** every item id must be unique (a repeat is reported as a JS error by the test). Tag text collapses repeated spaces (use `·`, `→` or `;` to separate). The step card fits about **40 characters** of code per line. Callout and `say` titles are plain text (no backticks). `s.line()` takes one tone per call.
 
 **Layout rules:** a step title tag at `(400, 34)` with cls `title` (as in Lesson 1); keep 20 px from every edge; no two boxes overlap; at most ~8 things visible at once; leave room at the bottom (y > 540 is the edge). Prefer one clear picture per step over many small labels.
 
