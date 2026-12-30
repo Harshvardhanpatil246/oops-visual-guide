@@ -31,7 +31,7 @@ const COURSE = {
       { n: 15, id: 'inheritance', title: 'Inheritance: IS-A, Parent and Child Classes', priority: 'must', ready: true, q: 52, keys: 'base class derived class superclass subclass reuse limitations isinstance issubclass' },
       { n: 16, id: 'super-function', title: 'super() and the Order of __init__ Calls', priority: 'must', ready: true, q: 45, keys: 'super parent constructor call order' },
       { n: 17, id: 'inheritance-types-mro', title: 'Types of Inheritance, the Diamond Problem and MRO', priority: 'must', ready: true, q: 54, keys: 'single multilevel hierarchical multiple hybrid diamond mro method resolution order java c++' },
-      { n: 18, id: 'relationships', title: 'Association, Aggregation and Composition (HAS-A)', priority: 'imp', keys: 'has-a is-a composition vs inheritance aggregation association' },
+      { n: 18, id: 'relationships', title: 'Association, Aggregation and Composition (HAS-A)', priority: 'imp', ready: true, q: 45, keys: 'has-a is-a composition vs inheritance aggregation association' },
     ]},
     { id: 'polymorphism', title: 'Polymorphism', icon: '🎭', blurb: 'One name, many forms: overriding, duck typing and overloading.', lessons: [
       { n: 19, id: 'polymorphism-overriding', title: 'Polymorphism and Method Overriding', priority: 'must', keys: 'runtime polymorphism override dynamic dispatch' },

@@ -46,7 +46,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 | 15 | Inheritance: IS-A, Parent and Child Classes | 🔴 | ✅ Ready |
 | 16 | super() and the Order of __init__ Calls | 🔴 | ✅ Ready |
 | 17 | Types of Inheritance, the Diamond Problem and MRO | 🔴 | ✅ Ready |
-| 18 | Association, Aggregation and Composition (HAS-A) | 🟡 | ⬜ |
+| 18 | Association, Aggregation and Composition (HAS-A) | 🟡 | ✅ Ready |
 | | **Module 5: Polymorphism** | | |
 | 19 | Polymorphism and Method Overriding | 🔴 | ⬜ |
 | 20 | Duck Typing: Polymorphism the Python Way | 🟡 | ⬜ |
