@@ -590,7 +590,7 @@ const OOP_SAY = [
   [/\bIS-A\b/gi, 'is a'], [/\bHAS-A\b/gi, 'has a'], [/\bPART-OF\b/gi, 'part of'],
   [/\bvtables?\b/gi, m => /s$/i.test(m) ? 'V tables' : 'V table'], [/\bvptrs?\b/gi, 'V pointer'],
   [/\bSOLID\b/g, 'solid'], [/\bDRY\b/g, 'dry'], [/\bKISS\b/g, 'kiss'], [/\bYAGNI\b/g, 'yagni'],
-  [/\b__init__\b/g, 'dunder init'], [/\b__str__\b/g, 'dunder string'], [/\b__repr__\b/g, 'dunder repper'],
+  [/\b__mro__\b/g, 'dunder M R O'], [/\b__init__\b/g, 'dunder init'], [/\b__str__\b/g, 'dunder string'], [/\b__repr__\b/g, 'dunder repper'],
   [/\b__(eq|ne|lt|le|gt|ge)__\b/g, (m, x) => 'dunder ' + x.toUpperCase().split('').join(' ')],
   [/\b__(get|set|del)item__\b/g, 'dunder $1 item'], [/\b__([ri])(add|sub|mul|truediv|floordiv|mod|pow|and|or)__\b/g, (m, p, x) => 'dunder ' + p.toUpperCase() + ' ' + x], [/\b__(\w+)__\b/g, 'dunder $1'],
   // underscores: name mangling first, then __private and _protected names, then snake_case joins
