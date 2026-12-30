@@ -43,7 +43,7 @@ code { font-family: var(--mono); font-size: .86em; background: var(--surface-2);
 kbd { font-family: var(--font); font-size: 11px; color: var(--muted); background: var(--surface); border: 1px solid var(--field-line); border-radius: 6px; padding: 1px 6px; }
 button { font: inherit; color: inherit; cursor: pointer; letter-spacing: inherit; }
 /* code must show exactly what is typed: no ligatures (-> must not become an arrow, >= must not become ≥) */
-code, pre, kbd, .code-text, .code-ln, .card-row, .slot-name, .slot-val, .tag.code .tag-text, .qcode, .formula__f { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+code, pre, kbd, .code-text, .code-ln, .card-row, .slot-name, .slot-val, .tag.code .tag-text, .qcode, .formula__f { font-variant-ligatures: none !important; font-feature-settings: "liga" 0, "calt" 0 !important; }
 .icon { flex: none; }
 
 /* ---------- shell ---------- */
@@ -382,7 +382,8 @@ svg.instant .item, svg.instant .item > .pop, svg.instant .arrow-path, svg.instan
 .blk-edge { fill: none; stroke: var(--blk-stroke); stroke-width: 1.3; stroke-linejoin: round; }
 .blk-label { fill: var(--blk-ink); font-weight: 800; letter-spacing: -.01em; }
 .blk-side { fill: var(--blk-ink); font-weight: 600; opacity: .8; letter-spacing: .01em; }
-.blk-icon { dominant-baseline: middle; }
+.blk-icon { dominant-baseline: middle; fill: var(--blk-ink); }
+.block--dark .blk-icon { fill: var(--dk-ink); } .block--accent .blk-icon { fill: var(--acc-ink); }
 .blk-grid { stroke: var(--accent-strong); stroke-width: 1; opacity: .28; }
 .block--accent .blk-top { fill: var(--acc-top); stroke: var(--acc-stroke); } .block--accent .blk-left { fill: var(--acc-left); stroke: var(--acc-left); } .block--accent .blk-right { fill: var(--acc-right); stroke: var(--acc-right); }
 .block--accent .blk-edge { stroke: var(--acc-stroke); } .block--accent .blk-label, .block--accent .blk-side { fill: var(--acc-ink); }

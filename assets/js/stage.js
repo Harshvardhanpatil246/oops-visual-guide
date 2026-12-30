@@ -592,7 +592,7 @@ const OOP_SAY = [
   [/\bSOLID\b/g, 'solid'], [/\bDRY\b/g, 'dry'], [/\bKISS\b/g, 'kiss'], [/\bYAGNI\b/g, 'yagni'],
   [/\b__init__\b/g, 'dunder init'], [/\b__str__\b/g, 'dunder string'], [/\b__repr__\b/g, 'dunder repper'],
   [/\b__(eq|ne|lt|le|gt|ge)__\b/g, (m, x) => 'dunder ' + x.toUpperCase().split('').join(' ')],
-  [/\b__(get|set|del)item__\b/g, 'dunder $1 item'], [/\b__(\w+)__\b/g, 'dunder $1'],
+  [/\b__(get|set|del)item__\b/g, 'dunder $1 item'], [/\b__([ri])(add|sub|mul|truediv|floordiv|mod|pow|and|or)__\b/g, (m, p, x) => 'dunder ' + p.toUpperCase() + ' ' + x], [/\b__(\w+)__\b/g, 'dunder $1'],
   // underscores: name mangling first, then __private and _protected names, then snake_case joins
   [/(^|[^\w])_([A-Z]\w*?)__([A-Za-z]\w*)/g, '$1underscore $2 double underscore $3'], [/(^|[^\w])__([A-Za-z]\w*)/g, '$1double underscore $2'],
   [/(^|[^\w])_([A-Za-z]\w*)/g, '$1underscore $2'], [/([A-Za-z0-9])_(?=[A-Za-z0-9])/g, '$1 '],
@@ -650,7 +650,7 @@ const Narrator = {
   setVoice(name) { this.voiceName = name; localStorage.setItem('oop-voice-name', name); },
   /* Turn caption text into text that sounds right when spoken */
   speakable(html) {
-    let t = html.replace(/<[^>]+>/g, '').replace(/&amp;/g, ' and ').replace(/&lt;/g, ' less than ').replace(/&gt;/g, ' greater than ');
+    let t = html.replace(/<\/?(b|i|em|strong|br|code|span|p|a|small|sub|sup)\b[^>]*>/gi, '').replace(/&amp;/g, ' and ').replace(/&lt;/g, ' less than ').replace(/&gt;/g, ' greater than ');
     const rep = [
       ...OOP_SAY,
       [/\be\.g\./gi, 'for example'], [/\bi\.e\./gi, 'that is'], [/\bvs\.?(?=\s)/gi, 'versus'], [/\betc\./gi, 'etcetera'],
@@ -658,6 +658,7 @@ const Narrator = {
       [/\bPCs\b/g, "P C's"], [/\bATMs\b/g, "A T M's"], [/\bAPIs\b/g, "A P I's"], [/\bIDEs\b/g, "I D E's"], [/\bIDs\b/g, "I D's"], [/\bMySQL\b/g, 'My S Q L'], [/\bJSON\b/g, 'jason'],
       [/\bJDK\b/g, 'J D K'], [/\bJRE\b/g, 'J R E'], [/\bJVM\b/g, 'J V M'], [/\bJIT\b/g, 'J I T'],
       [/ = /g, ' is '], [/ \+ /g, ' plus '], [/ \/ /g, ' or '], [/(\w)\(\)/g, '$1'],
+      [/</g, ' less than '], [/>/g, ' greater than '],
     ];
     rep.forEach(([a, b]) => { t = t.replace(a, b); });
     ['API', 'IDE', 'UML', 'MRO', 'ABC', 'ABCs', 'EAFP', 'LBYL', 'PEP', 'LLD', 'HLD', 'GC', 'IO', 'CPU', 'RAM', 'ID', 'SQL', 'HTTP', 'URL', 'UI', 'PDF', 'ATM', 'UPI', 'PIN', 'OTP', 'EMI', 'DB', 'DTO', 'MVC', 'ORM', 'JDBC', 'CRUD', 'TCS', 'HCL', 'IBM', 'GFG', 'MCQ', 'MCQs', 'PYQ', 'PYQs', 'SBI', 'RBI', 'SEBI', 'IT', 'CS', 'CSE', 'OS', 'CN', 'DBMS', 'DSA', 'LTI', 'HR', 'PC', 'USB', 'SDK', 'GUI', 'CLI', 'REST', 'AI', 'ML']

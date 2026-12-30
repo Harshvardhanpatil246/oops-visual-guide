@@ -23,7 +23,7 @@ const COURSE = {
     ]},
     { id: 'special-methods', title: 'Special Methods and Object Lifecycle', icon: '🪄', blurb: 'Dunder methods, operators, object lifetime and copying.', lessons: [
       { n: 11, id: 'dunder-methods', title: 'Magic (Dunder) Methods: __str__, __repr__, __len__ and More', priority: 'must', ready: true, q: 47, keys: 'magic methods special methods str repr len eq' },
-      { n: 12, id: 'operator-overloading', title: 'Operator Overloading', priority: 'imp', keys: 'operator overloading add eq lt c++ friend cannot be overloaded' },
+      { n: 12, id: 'operator-overloading', title: 'Operator Overloading', priority: 'imp', ready: true, q: 52, keys: 'operator overloading add eq lt c++ friend cannot be overloaded' },
       { n: 13, id: 'object-lifetime', title: 'Object Lifetime: __del__, Destructors and Garbage Collection', priority: 'must', keys: 'destructor del garbage collection reference counting finalize c++ destructor order' },
       { n: 14, id: 'copying-objects', title: 'Copying Objects: Shallow Copy vs Deep Copy', priority: 'imp', keys: 'copy deepcopy copy constructor assignment' },
     ]},

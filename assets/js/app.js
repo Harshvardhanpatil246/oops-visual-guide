@@ -22,6 +22,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 function md(s) {
   const codes = [];
   s = String(s).replace(/`([^`]+)`/g, (m, c) => { codes.push('<code>' + esc(c) + '</code>'); return '\u0000' + (codes.length - 1) + '\u0000'; });
+  s = esc(s);                        // lesson text is plain text: show < and > as typed (e.g. <class 'int'>)
   s = s.replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
     .replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, '$1<i>$2</i>')
     .replace(/\[([^\]]+)\]\((https?:[^)\s]+|#[^)\s]*)\)/g, (m, t, u) => u.startsWith('#') ? `<a href="${u}">${t}</a>` : `<a href="${u}" target="_blank" rel="noopener">${t}</a>`);
@@ -30,7 +31,7 @@ function md(s) {
 /* text for the voice: inside `code`, dots become "dot", camelCase is split, <T> reads "of T"; formatting marks removed */
 const plain = s => String(s)
   .replace(/`([^`]+)`/g, (m, c) => ' ' + c.replace(/<([\w ,?]+)>/g, ' of $1 ').replace(/([a-z])([A-Z])/g, '$1 $2').replace(/([A-Za-z0-9_)\]])\.([A-Za-z_])/g, '$1 dot $2').replace(/([^=!<>+\-*/])=(?!=)/g, '$1 equals ').replace(/\*/g, ' star ') + ' ')
-  .replace(/<[^>]+>/g, '').replace(/\*\*/g, '').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, '$1$2')
+  .replace(/\*\*/g, '').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, '$1$2')
   .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
 
 const ALL = COURSE.modules.flatMap(m => m.lessons.map(l => ({ ...l, module: m })));

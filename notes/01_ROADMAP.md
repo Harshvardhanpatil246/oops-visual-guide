@@ -39,7 +39,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 | 10 | Abstraction, and Abstraction vs Encapsulation | 🔴 | ✅ Ready |
 | | **Module 3: Special Methods and Object Lifecycle** | | |
 | 11 | Magic (Dunder) Methods: __str__, __repr__, __len__ and More | 🔴 | ✅ Ready |
-| 12 | Operator Overloading | 🟡 | ⬜ |
+| 12 | Operator Overloading | 🟡 | ✅ Ready |
 | 13 | Object Lifetime: __del__, Destructors and Garbage Collection | 🔴 | ⬜ |
 | 14 | Copying Objects: Shallow Copy vs Deep Copy | 🟡 | ⬜ |
 | | **Module 4: Inheritance** | | |
