@@ -9,8 +9,8 @@ const COURSE = {
   modules: [
     { id: 'foundations', title: 'Foundations', icon: '🧱', blurb: 'What OOP is, classes and objects, self, and what really happens in memory.', lessons: [
       { n: 1, id: 'what-is-oop', title: 'Why OOP? Procedural vs Object-Oriented Programming', priority: 'must', ready: true, q: 44, keys: 'oops meaning need advantages disadvantages paradigm four pillars features' },
-      { n: 2, id: 'class-and-object', title: 'Class and Object', priority: 'must', keys: 'blueprint instance state behaviour class vs object memory' },
-      { n: 3, id: 'first-class', title: 'Your First Class: Attributes, Methods and self', priority: 'must', keys: 'self instance attribute method dot this' },
+      { n: 2, id: 'class-and-object', title: 'Class and Object', priority: 'must', ready: true, q: 46, keys: 'blueprint instance state behaviour class vs object memory' },
+      { n: 3, id: 'first-class', title: 'Your First Class: Attributes, Methods and self', priority: 'must', ready: true, q: 44, keys: 'self instance attribute method dot this' },
       { n: 4, id: 'objects-in-memory', title: 'Objects in Memory: References, id(), is vs ==', priority: 'must', keys: 'reference name binding aliasing mutable immutable identity equality' },
     ]},
     { id: 'building-classes', title: 'Building Classes', icon: '🏗️', blurb: 'Constructors, class vs instance data, access control, encapsulation and abstraction.', lessons: [

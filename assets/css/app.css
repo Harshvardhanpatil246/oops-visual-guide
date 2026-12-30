@@ -42,6 +42,8 @@ a:hover { text-decoration: underline; }
 code { font-family: var(--mono); font-size: .86em; background: var(--surface-2); border: 1px solid var(--line-soft); padding: 1px 5px; border-radius: 6px; letter-spacing: 0; }
 kbd { font-family: var(--font); font-size: 11px; color: var(--muted); background: var(--surface); border: 1px solid var(--field-line); border-radius: 6px; padding: 1px 6px; }
 button { font: inherit; color: inherit; cursor: pointer; letter-spacing: inherit; }
+/* code must show exactly what is typed: no ligatures (-> must not become an arrow, >= must not become ≥) */
+code, pre, kbd, .code-text, .code-ln, .card-row, .slot-name, .slot-val, .tag.code .tag-text, .qcode, .formula__f { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
 .icon { flex: none; }
 
 /* ---------- shell ---------- */

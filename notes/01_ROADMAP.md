@@ -27,8 +27,8 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 |---|---|---|---|
 | | **Module 1: Foundations** | | |
 | 01 | Why OOP? Procedural vs Object-Oriented Programming | 🔴 | ✅ Ready |
-| 02 | Class and Object | 🔴 | ⬜ |
-| 03 | Your First Class: Attributes, Methods and self | 🔴 | ⬜ |
+| 02 | Class and Object | 🔴 | ✅ Ready |
+| 03 | Your First Class: Attributes, Methods and self | 🔴 | ✅ Ready |
 | 04 | Objects in Memory: References, id(), is vs == | 🔴 | ⬜ |
 | | **Module 2: Building Classes** | | |
 | 05 | Constructors: __init__, Default Values and Alternative Constructors | 🔴 | ⬜ |
