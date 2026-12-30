@@ -19,10 +19,10 @@ const COURSE = {
       { n: 7, id: 'classmethod-staticmethod', title: '@classmethod vs @staticmethod', priority: 'must', keys: 'static method class method cls factory' },
       { n: 8, id: 'access-control', title: 'Access Control: Public, _Protected and __Private', priority: 'must', ready: true, q: 45, keys: 'access modifiers specifiers name mangling private protected public java c++' },
       { n: 9, id: 'encapsulation', title: 'Encapsulation: Getters, Setters and @property', priority: 'must', ready: true, q: 45, keys: 'data hiding property validation pillar' },
-      { n: 10, id: 'abstraction', title: 'Abstraction, and Abstraction vs Encapsulation', priority: 'must', keys: 'hide details pillar data abstraction how achieved' },
+      { n: 10, id: 'abstraction', title: 'Abstraction, and Abstraction vs Encapsulation', priority: 'must', ready: true, q: 43, keys: 'hide details pillar data abstraction how achieved' },
     ]},
     { id: 'special-methods', title: 'Special Methods and Object Lifecycle', icon: '🪄', blurb: 'Dunder methods, operators, object lifetime and copying.', lessons: [
-      { n: 11, id: 'dunder-methods', title: 'Magic (Dunder) Methods: __str__, __repr__, __len__ and More', priority: 'must', keys: 'magic methods special methods str repr len eq' },
+      { n: 11, id: 'dunder-methods', title: 'Magic (Dunder) Methods: __str__, __repr__, __len__ and More', priority: 'must', ready: true, q: 47, keys: 'magic methods special methods str repr len eq' },
       { n: 12, id: 'operator-overloading', title: 'Operator Overloading', priority: 'imp', keys: 'operator overloading add eq lt c++ friend cannot be overloaded' },
       { n: 13, id: 'object-lifetime', title: 'Object Lifetime: __del__, Destructors and Garbage Collection', priority: 'must', keys: 'destructor del garbage collection reference counting finalize c++ destructor order' },
       { n: 14, id: 'copying-objects', title: 'Copying Objects: Shallow Copy vs Deep Copy', priority: 'imp', keys: 'copy deepcopy copy constructor assignment' },

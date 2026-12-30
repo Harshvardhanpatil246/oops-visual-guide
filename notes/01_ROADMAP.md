@@ -36,9 +36,9 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 | 07 | @classmethod vs @staticmethod | 🔴 | ⬜ |
 | 08 | Access Control: Public, _Protected and __Private | 🔴 | ✅ Ready |
 | 09 | Encapsulation: Getters, Setters and @property | 🔴 | ✅ Ready |
-| 10 | Abstraction, and Abstraction vs Encapsulation | 🔴 | ⬜ |
+| 10 | Abstraction, and Abstraction vs Encapsulation | 🔴 | ✅ Ready |
 | | **Module 3: Special Methods and Object Lifecycle** | | |
-| 11 | Magic (Dunder) Methods: __str__, __repr__, __len__ and More | 🔴 | ⬜ |
+| 11 | Magic (Dunder) Methods: __str__, __repr__, __len__ and More | 🔴 | ✅ Ready |
 | 12 | Operator Overloading | 🟡 | ⬜ |
 | 13 | Object Lifetime: __del__, Destructors and Garbage Collection | 🔴 | ⬜ |
 | 14 | Copying Objects: Shallow Copy vs Deep Copy | 🟡 | ⬜ |
