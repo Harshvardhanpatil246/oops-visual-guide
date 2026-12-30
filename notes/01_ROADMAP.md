@@ -41,7 +41,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 | 11 | Magic (Dunder) Methods: __str__, __repr__, __len__ and More | 🔴 | ✅ Ready |
 | 12 | Operator Overloading | 🟡 | ✅ Ready |
 | 13 | Object Lifetime: __del__, Destructors and Garbage Collection | 🔴 | ✅ Ready |
-| 14 | Copying Objects: Shallow Copy vs Deep Copy | 🟡 | ⬜ |
+| 14 | Copying Objects: Shallow Copy vs Deep Copy | 🟡 | ✅ Ready |
 | | **Module 4: Inheritance** | | |
 | 15 | Inheritance: IS-A, Parent and Child Classes | 🔴 | ⬜ |
 | 16 | super() and the Order of __init__ Calls | 🔴 | ⬜ |

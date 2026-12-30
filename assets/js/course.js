@@ -25,7 +25,7 @@ const COURSE = {
       { n: 11, id: 'dunder-methods', title: 'Magic (Dunder) Methods: __str__, __repr__, __len__ and More', priority: 'must', ready: true, q: 47, keys: 'magic methods special methods str repr len eq' },
       { n: 12, id: 'operator-overloading', title: 'Operator Overloading', priority: 'imp', ready: true, q: 52, keys: 'operator overloading add eq lt c++ friend cannot be overloaded' },
       { n: 13, id: 'object-lifetime', title: 'Object Lifetime: __del__, Destructors and Garbage Collection', priority: 'must', ready: true, q: 50, keys: 'destructor del garbage collection reference counting finalize c++ destructor order' },
-      { n: 14, id: 'copying-objects', title: 'Copying Objects: Shallow Copy vs Deep Copy', priority: 'imp', keys: 'copy deepcopy copy constructor assignment' },
+      { n: 14, id: 'copying-objects', title: 'Copying Objects: Shallow Copy vs Deep Copy', priority: 'imp', ready: true, q: 49, keys: 'copy deepcopy copy constructor assignment' },
     ]},
     { id: 'inheritance', title: 'Inheritance', icon: '🧬', blurb: 'IS-A and HAS-A: reusing and combining classes.', lessons: [
       { n: 15, id: 'inheritance', title: 'Inheritance: IS-A, Parent and Child Classes', priority: 'must', keys: 'base class derived class superclass subclass reuse limitations isinstance issubclass' },
