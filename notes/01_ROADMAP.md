@@ -43,7 +43,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 | 13 | Object Lifetime: __del__, Destructors and Garbage Collection | 🔴 | ✅ Ready |
 | 14 | Copying Objects: Shallow Copy vs Deep Copy | 🟡 | ✅ Ready |
 | | **Module 4: Inheritance** | | |
-| 15 | Inheritance: IS-A, Parent and Child Classes | 🔴 | ⬜ |
+| 15 | Inheritance: IS-A, Parent and Child Classes | 🔴 | ✅ Ready |
 | 16 | super() and the Order of __init__ Calls | 🔴 | ⬜ |
 | 17 | Types of Inheritance, the Diamond Problem and MRO | 🔴 | ⬜ |
 | 18 | Association, Aggregation and Composition (HAS-A) | 🟡 | ⬜ |

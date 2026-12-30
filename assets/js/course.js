@@ -28,7 +28,7 @@ const COURSE = {
       { n: 14, id: 'copying-objects', title: 'Copying Objects: Shallow Copy vs Deep Copy', priority: 'imp', ready: true, q: 49, keys: 'copy deepcopy copy constructor assignment' },
     ]},
     { id: 'inheritance', title: 'Inheritance', icon: '🧬', blurb: 'IS-A and HAS-A: reusing and combining classes.', lessons: [
-      { n: 15, id: 'inheritance', title: 'Inheritance: IS-A, Parent and Child Classes', priority: 'must', keys: 'base class derived class superclass subclass reuse limitations isinstance issubclass' },
+      { n: 15, id: 'inheritance', title: 'Inheritance: IS-A, Parent and Child Classes', priority: 'must', ready: true, q: 52, keys: 'base class derived class superclass subclass reuse limitations isinstance issubclass' },
       { n: 16, id: 'super-function', title: 'super() and the Order of __init__ Calls', priority: 'must', keys: 'super parent constructor call order' },
       { n: 17, id: 'inheritance-types-mro', title: 'Types of Inheritance, the Diamond Problem and MRO', priority: 'must', keys: 'single multilevel hierarchical multiple hybrid diamond mro method resolution order java c++' },
       { n: 18, id: 'relationships', title: 'Association, Aggregation and Composition (HAS-A)', priority: 'imp', keys: 'has-a is-a composition vs inheritance aggregation association' },
