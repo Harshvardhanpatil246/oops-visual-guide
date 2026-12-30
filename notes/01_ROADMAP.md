@@ -44,7 +44,7 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 | 14 | Copying Objects: Shallow Copy vs Deep Copy | 🟡 | ✅ Ready |
 | | **Module 4: Inheritance** | | |
 | 15 | Inheritance: IS-A, Parent and Child Classes | 🔴 | ✅ Ready |
-| 16 | super() and the Order of __init__ Calls | 🔴 | ⬜ |
+| 16 | super() and the Order of __init__ Calls | 🔴 | ✅ Ready |
 | 17 | Types of Inheritance, the Diamond Problem and MRO | 🔴 | ⬜ |
 | 18 | Association, Aggregation and Composition (HAS-A) | 🟡 | ⬜ |
 | | **Module 5: Polymorphism** | | |
