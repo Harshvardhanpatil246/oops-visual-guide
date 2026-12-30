@@ -15,8 +15,8 @@ const COURSE = {
     ]},
     { id: 'building-classes', title: 'Building Classes', icon: '🏗️', blurb: 'Constructors, class vs instance data, access control, encapsulation and abstraction.', lessons: [
       { n: 5, id: 'constructors', title: 'Constructors: __init__, Default Values and Alternative Constructors', priority: 'must', ready: true, q: 50, keys: 'init constructor default parameterised __new__ overloading constructors' },
-      { n: 6, id: 'class-vs-instance', title: 'Class Attributes vs Instance Attributes', priority: 'must', keys: 'static variable class variable shared counter' },
-      { n: 7, id: 'classmethod-staticmethod', title: '@classmethod vs @staticmethod', priority: 'must', keys: 'static method class method cls factory' },
+      { n: 6, id: 'class-vs-instance', title: 'Class Attributes vs Instance Attributes', priority: 'must', ready: true, q: 48, keys: 'static variable class variable shared counter' },
+      { n: 7, id: 'classmethod-staticmethod', title: '@classmethod vs @staticmethod', priority: 'must', ready: true, q: 48, keys: 'static method class method cls factory' },
       { n: 8, id: 'access-control', title: 'Access Control: Public, _Protected and __Private', priority: 'must', ready: true, q: 45, keys: 'access modifiers specifiers name mangling private protected public java c++' },
       { n: 9, id: 'encapsulation', title: 'Encapsulation: Getters, Setters and @property', priority: 'must', ready: true, q: 45, keys: 'data hiding property validation pillar' },
       { n: 10, id: 'abstraction', title: 'Abstraction, and Abstraction vs Encapsulation', priority: 'must', ready: true, q: 43, keys: 'hide details pillar data abstraction how achieved' },

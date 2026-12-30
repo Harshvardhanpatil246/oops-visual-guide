@@ -32,8 +32,8 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 | 04 | Objects in Memory: References, id(), is vs == | 🔴 | ✅ Ready |
 | | **Module 2: Building Classes** | | |
 | 05 | Constructors: __init__, Default Values and Alternative Constructors | 🔴 | ✅ Ready |
-| 06 | Class Attributes vs Instance Attributes | 🔴 | ⬜ |
-| 07 | @classmethod vs @staticmethod | 🔴 | ⬜ |
+| 06 | Class Attributes vs Instance Attributes | 🔴 | ✅ Ready |
+| 07 | @classmethod vs @staticmethod | 🔴 | ✅ Ready |
 | 08 | Access Control: Public, _Protected and __Private | 🔴 | ✅ Ready |
 | 09 | Encapsulation: Getters, Setters and @property | 🔴 | ✅ Ready |
 | 10 | Abstraction, and Abstraction vs Encapsulation | 🔴 | ✅ Ready |
