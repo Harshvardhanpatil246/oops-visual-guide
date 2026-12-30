@@ -34,8 +34,8 @@ Priority: 🔴 must · 🟡 important · 🟢 awareness · 🎯 govt exams. Coun
 | 05 | Constructors: __init__, Default Values and Alternative Constructors | 🔴 | ⬜ |
 | 06 | Class Attributes vs Instance Attributes | 🔴 | ⬜ |
 | 07 | @classmethod vs @staticmethod | 🔴 | ⬜ |
-| 08 | Access Control: Public, _Protected and __Private | 🔴 | ⬜ |
-| 09 | Encapsulation: Getters, Setters and @property | 🔴 | ⬜ |
+| 08 | Access Control: Public, _Protected and __Private | 🔴 | ✅ Ready |
+| 09 | Encapsulation: Getters, Setters and @property | 🔴 | ✅ Ready |
 | 10 | Abstraction, and Abstraction vs Encapsulation | 🔴 | ⬜ |
 | | **Module 3: Special Methods and Object Lifecycle** | | |
 | 11 | Magic (Dunder) Methods: __str__, __repr__, __len__ and More | 🔴 | ⬜ |

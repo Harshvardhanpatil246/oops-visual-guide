@@ -17,8 +17,8 @@ const COURSE = {
       { n: 5, id: 'constructors', title: 'Constructors: __init__, Default Values and Alternative Constructors', priority: 'must', keys: 'init constructor default parameterised __new__ overloading constructors' },
       { n: 6, id: 'class-vs-instance', title: 'Class Attributes vs Instance Attributes', priority: 'must', keys: 'static variable class variable shared counter' },
       { n: 7, id: 'classmethod-staticmethod', title: '@classmethod vs @staticmethod', priority: 'must', keys: 'static method class method cls factory' },
-      { n: 8, id: 'access-control', title: 'Access Control: Public, _Protected and __Private', priority: 'must', keys: 'access modifiers specifiers name mangling private protected public java c++' },
-      { n: 9, id: 'encapsulation', title: 'Encapsulation: Getters, Setters and @property', priority: 'must', keys: 'data hiding property validation pillar' },
+      { n: 8, id: 'access-control', title: 'Access Control: Public, _Protected and __Private', priority: 'must', ready: true, q: 45, keys: 'access modifiers specifiers name mangling private protected public java c++' },
+      { n: 9, id: 'encapsulation', title: 'Encapsulation: Getters, Setters and @property', priority: 'must', ready: true, q: 45, keys: 'data hiding property validation pillar' },
       { n: 10, id: 'abstraction', title: 'Abstraction, and Abstraction vs Encapsulation', priority: 'must', keys: 'hide details pillar data abstraction how achieved' },
     ]},
     { id: 'special-methods', title: 'Special Methods and Object Lifecycle', icon: '🪄', blurb: 'Dunder methods, operators, object lifetime and copying.', lessons: [

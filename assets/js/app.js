@@ -29,7 +29,7 @@ function md(s) {
 }
 /* text for the voice: inside `code`, dots become "dot", camelCase is split, <T> reads "of T"; formatting marks removed */
 const plain = s => String(s)
-  .replace(/`([^`]+)`/g, (m, c) => ' ' + c.replace(/<([\w ,?]+)>/g, ' of $1 ').replace(/([a-z])([A-Z])/g, '$1 $2').replace(/([A-Za-z_)\]])\.([A-Za-z_])/g, '$1 dot $2').replace(/\*/g, ' star ') + ' ')
+  .replace(/`([^`]+)`/g, (m, c) => ' ' + c.replace(/<([\w ,?]+)>/g, ' of $1 ').replace(/([a-z])([A-Z])/g, '$1 $2').replace(/([A-Za-z0-9_)\]])\.([A-Za-z_])/g, '$1 dot $2').replace(/([^=!<>+\-*/])=(?!=)/g, '$1 equals ').replace(/\*/g, ' star ') + ' ')
   .replace(/<[^>]+>/g, '').replace(/\*\*/g, '').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, '$1$2')
   .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
 
